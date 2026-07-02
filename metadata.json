@@ -1,0 +1,6 @@
+{
+  "name": "TalentSense AI",
+  "description": "AI-powered candidate intelligence, semantic search, hybrid ranking, and explainable hiring decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
